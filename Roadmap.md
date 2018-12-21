@@ -1,4 +1,3 @@
-# Roadmap
 This roadmap contains all the tweaks, improvements and new features we plan for Northwind Traders. Of course, things change and we may shuffle priorities at any time. We learn a lot from other developers, so don't hesitate to contact us with your ideas and feedback.
 
 Check the [Kanban board](https://github.com/JasonGT/NorthwindTraders/projects/1) for an overview.
